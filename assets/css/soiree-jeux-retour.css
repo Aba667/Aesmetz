@@ -1,0 +1,26 @@
+.recap-heading { padding-block: var(--e-6) var(--e-7); background: var(--papier-clair); }
+.recap-heading__grid { display: grid; align-items: center; gap: var(--e-6); }
+.recap-heading h1 { font-size: var(--t-4); line-height: 1.12; text-wrap: balance; }
+.recap-lead { margin-top: var(--e-4); color: var(--ink-soft); font-size: var(--t-1); }
+.recap-links { display: flex; flex-wrap: wrap; gap: var(--e-4); margin-top: var(--e-4); }
+.recap-links a { display: inline-flex; align-items: center; gap: var(--e-3); min-height: 44px; font-weight: 600; }
+.recap-cover { margin: 0; min-width: 0; }
+.recap-cover a { display: block; }
+.recap-cover img { display: block; width: 100%; height: auto; }
+.recap-cover figcaption, .recap-video figcaption { margin-top: var(--e-2); color: var(--ink-soft); font-size: .875rem; }
+.recap-story { max-width: 760px; }
+.recap-section { scroll-margin-top: calc(var(--entete-h) + 1.5rem); }
+.recap-gallery { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.recap-gallery .recap-photo { aspect-ratio: 16 / 9; }
+.recap-gallery .recap-photo img { filter: none; object-fit: contain; }
+.recap-video { max-width: 880px; margin: 0 auto; }
+.recap-video video { display: block; width: 100%; height: auto; background: #151a16; aspect-ratio: 832 / 464; }
+.recap-end { padding-block: 0 var(--e-7); }
+.recap-end p { color: var(--ink-soft); font-size: .875rem; max-width: 760px; margin-bottom: var(--e-5); }
+@media (min-width: 540px) {
+  .recap-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 960px) {
+  .recap-heading__grid { grid-template-columns: 1fr 1.05fr; gap: var(--e-7); }
+  .recap-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
