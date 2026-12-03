@@ -1,0 +1,48 @@
+/* Journée d’intégration — 19 décembre 2026 */
+.hero__welcome--integration { grid-template-columns: auto minmax(0, 1fr) auto; }
+.integration-date { display: grid; place-content: center; min-width: 76px; min-height: 84px; border: 1px solid currentColor; text-align: center; line-height: 1.1; }
+.integration-date strong { font-family: var(--font-serif, Georgia, serif); font-size: 2rem; }
+.integration-date span { font-size: .875rem; letter-spacing: .1em; margin-top: .35rem; }
+.integration-hero { padding-block: clamp(2rem, 5vw, 4rem); border-bottom: 1px solid var(--filet); }
+.integration-hero__grid { display: grid; gap: 2rem; align-items: start; }
+.integration-hero h1 { font-size: clamp(2.2rem, 4.7vw, 4rem); line-height: 1.1; margin: .7rem 0 1.2rem; }
+.integration-hero__intro { font-size: 1.125rem; line-height: 1.7; max-width: 60ch; }
+.integration-when { color: var(--vert); font-weight: 700; margin-block: 1rem; }
+.integration-theme { border-left: 3px solid #b99549; padding-left: 1.25rem; margin: 1.5rem 0; font-family: Georgia, serif; font-size: clamp(1.2rem, 2.2vw, 1.55rem); line-height: 1.5; }
+.integration-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.integration-actions .btn { min-height: 44px; text-align: center; }
+.integration-poster { margin: 0; width: 100%; max-width: 440px; justify-self: center; }
+/* Le cadrage masque uniquement l’interface du téléphone autour de l’affiche fournie. */
+.integration-poster__frame { position: relative; overflow: hidden; aspect-ratio: 588 / 833; background: #f5edda; border: 1px solid #c5ac72; }
+.integration-poster__frame img { position: absolute; top: -26.7707%; left: 0; width: 100%; max-width: none; height: auto; display: block; }
+.integration-poster figcaption { margin-top: .6rem; font-size: .875rem; color: var(--ink-soft); }
+.integration-body { display: grid; gap: 2.5rem; align-items: start; }
+.integration-program { list-style: none; padding: 0; margin: 1.5rem 0; }
+.integration-program li { padding: 1rem 0; border-top: 1px solid var(--filet); }
+.integration-program li:last-child { border-bottom: 1px solid var(--filet); }
+.integration-program h3 { margin: 0 0 .35rem; font-size: 1.2rem; }
+.integration-program p { margin: 0; color: var(--ink-soft); }
+.integration-info { background: var(--papier-clair, #fffdf7); padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--filet); border-top: 4px solid var(--vert); }
+.integration-info h2 { font-size: 1.6rem; margin: 0 0 1rem; }
+.integration-info dl { margin: 0; }
+.integration-info dl > div { padding: 1rem 0; border-top: 1px solid var(--filet); }
+.integration-info dt { font-weight: 700; color: var(--vert); margin-bottom: .35rem; }
+.integration-info dd { margin: 0; line-height: 1.6; }
+.integration-info .btn { width: 100%; margin-top: 1rem; }
+.integration-signature { margin-top: 2rem; color: var(--ink-soft); font-size: .9rem; }
+.integration-motto { margin: 2rem 0 0; font-family: Georgia, serif; font-style: italic; font-size: 1.4rem; color: var(--vert); }
+.integration-feature { background: #f3eddf; border-block: 1px solid var(--filet); }
+.integration-feature__grid { display: grid; gap: 2rem; align-items: center; }
+.integration-feature h2 { font-size: clamp(1.9rem, 3.5vw, 2.8rem); margin-block: .6rem 1rem; }
+.integration-feature__art { width: 100%; height: auto; border: 1px solid #c5ac72; }
+@media (min-width: 850px) {
+ .integration-hero__grid { grid-template-columns: minmax(0, 1.4fr) minmax(280px, .8fr); gap: 3.5rem; }
+ .integration-body { grid-template-columns: minmax(0, 1.45fr) minmax(280px, .85fr); gap: 4rem; }
+ .integration-feature__grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 3rem; }
+}
+@media (max-width: 700px) {
+ .hero__welcome--integration { grid-template-columns: auto minmax(0, 1fr); }
+ .hero__welcome--integration .hero__welcome-link { grid-column: 1 / -1; }
+ .integration-date { min-width: 64px; min-height: 76px; }
+}
+@media (max-width: 420px) { .integration-actions { flex-direction: column; } }

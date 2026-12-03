@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AESM//Evenements//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:integration-20261219@aesmetz.com
+DTSTAMP:20261203T205527Z
+DTSTART:20261219T180000Z
+SUMMARY:Journée d’intégration AESM 2026
+LOCATION:Salle socioculturelle de Bellecroix\, 13 rue de Toulouse\, 57070 
+ Metz
+DESCRIPTION:Programme et réservations : https://aesmetz.com/articles/jour
+ nee-integration-19-decembre-2026.html\nTarifs : 15 € nouveaux étudiant
+ s / 20 € anciens étudiants (plus d’un an en France).\nRéservations 
+ : +33 7 53 23 55 80
+URL:https://aesmetz.com/articles/journee-integration-19-decembre-2026.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
