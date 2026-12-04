@@ -120,7 +120,7 @@ session_start();
 
 $error = null;
 $sent = !empty($_SESSION['registration_sent']) && ($_GET['inscription'] ?? null) === 'recue';
-$open = cfg('english_registration_open') ?? true;
+$open = cfg('english_registration_open') ?? false;
 if ($method === 'POST') {
     try {
         if (!hash_equals(csrf(), posted('csrf'))) {
@@ -154,11 +154,11 @@ if ($method === 'POST') {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f4d2e">
   <title>Inscription aux rencontres d’anglais | AESM</title>
-  <meta name="description" content="Inscrivez-vous aux rencontres gratuites de l’AESM pour pratiquer l’anglais entre étudiants à Metz. Tous les niveaux sont bienvenus.">
+  <meta name="description" content="<?= $open ? 'Inscrivez-vous aux rencontres gratuites de l’AESM pour pratiquer l’anglais entre étudiants à Metz.' : 'Les inscriptions aux rencontres d’anglais de l’AESM sont fermées.' ?>">
   <link rel="canonical" href="<?= e(ENGLISH_REGISTRATION_URL) ?>">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Les rencontres d’anglais de l’AESM">
-  <meta property="og:description" content="Des rencontres gratuites pour pratiquer l’anglais entre étudiants à Metz. Inscription sans compte.">
+  <meta property="og:description" content="<?= $open ? 'Des rencontres gratuites pour pratiquer l’anglais entre étudiants à Metz. Inscription sans compte.' : 'Les inscriptions aux rencontres d’anglais de l’AESM sont fermées.' ?>">
   <meta property="og:url" content="<?= e(ENGLISH_REGISTRATION_URL) ?>">
   <meta property="og:image" content="https://aesmetz.com/assets/img/logo/aesm.png">
   <link rel="icon" href="/assets/img/logo/favicon.png" type="image/png">
